@@ -46,8 +46,8 @@ constexpr auto   kRefreshInterval    = 1h;
 constexpr auto   kBotPresenceInterval = 5s; // XI: Forever Offline
 constexpr uint16 kConnectionsPerPeer = 16;
 
-// hardcoded in polcore
-constexpr uint16 kIrcPort = 51240;
+// Isolated Windows test branch. The stock client relay uses 51240.
+constexpr uint16 kIrcPort = 52240;
 
 } // namespace
 
